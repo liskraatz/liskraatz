@@ -13,8 +13,8 @@ I am Lisa and I'm an international student from Germany currently on the path of
 
 ### Connect with me at: 
 
-LinkedIn <a href = "www.linkedin.com/in/lisa-kraatz-159b452b2">in/lisakraatz</a>  
-Email <a href = "www.linkedin.com/in/ lisa-kraatz-159b452b2">liskraatz@gmail.com</a>  
+LinkedIn <a href = "www.linkedin.com/in/lisa-kraatz-159b452b2" onclick="window.open('www.linkedin.com/in/lisa-kraatz-159b452b2', '_self');>in/lisakraatz</a>  
+Email liskraatz@gmail.com 
 
 
 

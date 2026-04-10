@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hello there 🤙
 
-<!--
-**liskraatz/liskraatz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am Lisa and I'm an international student from Germany currently on the path of becoming a web developer in Chicago. I enjoy designing stuff and doing photography. 
 
-Here are some ideas to get you started:
+### Languages and Tools I'm familiar with:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🐍 Python  
+🐸 JavaScript  
+✏️ Figma  
+🦩 InDesign  
+🪼 Photoshop  
+🍋 Illustrator  
+
+### Connect with me at: 
+
+LinkedIn <a href = "www.linkedin.com/in/lisa-kraatz-159b452b2">in/lisakraatz</a>  
+Email <a href = "www.linkedin.com/in/ lisa-kraatz-159b452b2">liskraatz@gmail.com</a>  
+
+
+
+
+

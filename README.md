@@ -14,7 +14,7 @@ I am Lisa and I'm an international student from Germany currently on the path of
 ### 📩 Connect with me at: 
 
 **LinkedIn:**   lisa-kraatz-159b452b2  
-**Email**: liskraatz@gmail.com 
+**Email**: liskraatz@gmail.com  
 **Portfolio**: lisa-kraatz.framer.website
 
 
